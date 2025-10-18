@@ -1,0 +1,6 @@
+workers,found,password,attempts,elapsed,attempts_per_sec,total_space
+1,TRUE,ABC,82,21.900,3.74,493039
+2,TRUE,ABC,165,22.292,7.40,493039
+3,TRUE,ABC,246,22.277,11.04,493039
+4,TRUE,ABC,331,22.926,14.44,493039
+10,TRUE,ABC,824,28.273,29.14,493039

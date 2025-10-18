@@ -1,0 +1,4 @@
+test_bcrypt:$2b$12$Fisbdra68n5wsJxjLloFne5dLjupuDjL4UvxXk9KyrxRJAoFN17gG:18295:0:99999:7:::
+test_sha256:$5$rounds=535000$F6YC.Xchk2P7DBmO$VUQ.fTBB/ethPYqhVu.SwEtQC1.ZpQiuD0Lovng.Fl.:18295:0:99999:7:::
+test_sha512:$6$rounds=656000$tQQnnwdXYVxIOf/h$.e5VlIfzRuQFHr7bcVAN4LAQP83PcGsJMlTu8EpFEn3w/q2SP.3gj.LUdermcYg71PbCbr4nKZoi8wDNA5Rvk.:18295:0:99999:7:::
+test_md5:$1$/bSRmKSI$pwv4JiF1BT4vbAxDiLWmH.:18295:0:99999:7:::

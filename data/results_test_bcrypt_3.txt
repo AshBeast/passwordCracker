@@ -1,0 +1,33 @@
+sequenceDiagram
+    autonumber
+    actor Admin as Admin (EOA)
+    participant Console as Admin Console (UI / Script)
+    participant Network as Ethereum Network (Nodes + Miners)
+    participant Contract as Voting.sol (0xCONTRACT)
+
+    Note over Admin,Network: 🏁 Step 1 — Contract Deployment
+
+    Admin ->> Console: Input election setup (title, candidates, start/end)
+    Admin ->> Console: Confirm & sign with private key
+    
+    Console ->> Network: Send contract creation tx (to=null, data=bytecode+args)
+    Network -->> Admin: Return txHash, pending status
+    Network ->> Network: Mine transaction in next block
+    Network ->> Admin: Return receipt (contractAddress = 0xCONTRACT)
+    Network ->> Contract: Create new contract account<br/>store runtime code + storage
+    Contract -->> Admin: emit ElectionConfigured(title, startTs, endTs)
+
+    Note over Admin,Contract: ✅ 0xCONTRACT now live on-chain
+
+    Note over Admin,Network: 🧾 Step 2 — Register Voters (Only possible before election window)
+
+    Admin ->> Console: Upload list of voter wallet addresses
+    Console ->> Network: send tx(to=0xCONTRACT, data=registerVoters(address[]))
+    Network ->> Contract: Execute registerVoters()
+    Contract ->> Contract: Update mapping registered[address]=true
+    Contract -->> Admin: emit VoterRegistered(address) events
+    Network -->> Admin: Return txReceipt (gasUsed, logs, success)
+
+    Note over Admin,Contract: ✅ All voters registered and stored on-chain
+
+

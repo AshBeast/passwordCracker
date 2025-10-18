@@ -1,0 +1,3 @@
+test_sha256:$5$rounds=1000$SALT2561$BU21pwLqLHc1HYqMrra7VU.qnW.JDa0dTH1CCKjQ755:::::::
+test_sha512:$6$rounds=656000$SALT5121$ROqD33uu7oOplUExPriE3mRgiJmt/uas9mRM/XDPJdqke6GzlXl8DW.Jxe5xwdleguYP4IXGmciLwPWVUPjIK0:::::::
+test_md5:$1$SALTMD51$w.DGWiD9oEbpgQFdFT/PF/:::::::

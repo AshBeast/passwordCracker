@@ -1,0 +1,1 @@
+workers	found	password	attempts	elapsed_s	attempts_per_sec	total_space	engine

@@ -1,0 +1,2 @@
+workers	found	password	attempts	elapsed_s	attempts_per_sec	total_space	engine
+1	True	ABC	82	19.068118	4.30	493039	threads

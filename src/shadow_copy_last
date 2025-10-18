@@ -1,0 +1,4 @@
+test_md5_last:<paste-md5-hash-here>:18295:0:99999:7:::
+test_sha256_last:<paste-sha256-hash-here>:18295:0:99999:7:::
+test_sha512_last:<paste-sha512-hash-here>:18295:0:99999:7:::
+test_bcrypt_last:<paste-bcrypt-hash-here>:18295:0:99999:7:::

@@ -1,0 +1,4 @@
+test_md5_last:$1$oFtAUVD4$Ch5dyEgnp2E7Ilajif/pl/:18295:0:99999:7:::
+test_sha256_last:$5$rounds=10000$/cTjuVwXz5HMLBIm$O5dydH15LiYAbqbeWzvnRWVuDiXBPOWKxZTvLExBoh9:18295:0:99999:7:::
+test_sha512_last:$6$rounds=20000$Cb1l70.1s2joA2d1$wXD3m0.WLYx9KnL0zZnPTCpo5W/vsN8Bs/jnDTVmnzR.NB1YBkaCk7n3gzlTNhl/zxff8F6L7rqNyWDHR5Sw4/:18295:0:99999:7:::
+test_bcrypt_last:$2b$12$kgiy/uCUujE8JxrF/L4OG.KG5bVA.a3c8sqbS3ksnudy3zCjwM/Om:18295:0:99999:7:::
